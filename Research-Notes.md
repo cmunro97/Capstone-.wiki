@@ -21,5 +21,7 @@ The valve is what turns the irrigation system on and off.
  
 **Isolation Valves** are used for manual systems that don't need to be shut off a lot. They are usually close to their water supply and can be put anywhere ina system.
 
-**Control Valves** theses valves turn the water on or off for single circuits. This would be helpful if a part of the garden is being irrigated differently from other parts of the garden. Control valves can be used for automated systems or they can be operated manually. You can also have many control valves within one system. You can have one valves that control many emitters 
+**Control Valves** theses valves turn the water on or off for single circuits. This would be helpful if a part of the garden is being irrigated differently from other parts of the garden. Control valves can be used for automated systems or they can be operated manually. You can also have many control valves within one system. You can have one valve that controls many emitters 
 
+## Backflow preventer
+The backflow preventer is there to prevent things like bacteria and other dirt from getting into the drinking water supply
