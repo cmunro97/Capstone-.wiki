@@ -6,15 +6,14 @@ Irrigation is bringing water to crops from another place. That could be in the f
 Drip irrigation works by having drip emitters close to the roots. This allows watering to be a lot more precise and is easier to control. The water is released slow and steady rate and is connected to some sort of hose. Another way to form drip irrigation is having the emitters built into the feeder hose instead of having rows for many emitters. For both systems, the size of the emitter is no larger than a quarter. 
 ### The history
 Simcha Blass was the inventor of drip irrigation. He was an engineer from Israel. First tested around the 1920s.
-Was invented by accident. --> He noticed that one tree was much healthier than other plants around it. He noticed a leaking pipe that was dripping slowly. He then tested many different forms until he found the perfect system.
-Things that drip irrigations have:
-- water source
-- some sort of filter 
-- air valve
-- A mainline
-- flush, ball, lateral flush, and bypass valves
-- polytube/ lateral
-- dripper/emitter
-- end stop
+Was invented by accident. He noticed that one tree was much healthier than other plants around it. He noticed a leaking pipe that was dripping slowly. He then tested many different forms until he found the perfect system.
 # How irrigation works
 
+Things that drip irrigations have:
+- water source
+- pressure regulator 
+- backflow preventer
+- A mainline
+- valve
+- dripper/emitter (18" between each)
+- end stop
