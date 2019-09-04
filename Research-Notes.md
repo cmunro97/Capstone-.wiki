@@ -8,7 +8,6 @@ Drip irrigation works by having drip emitters close to the roots. This allows wa
 Simcha Blass was the inventor of drip irrigation. He was an engineer from Israel. First tested around the 1920s.
 Was invented by accident. He noticed that one tree was much healthier than other plants around it. He noticed a leaking pipe that was dripping slowly. He then tested many different forms until he found the perfect system.
 # How irrigation works
-
 Things that drip irrigations have:
 - water source
 - pressure regulator 
@@ -17,3 +16,10 @@ Things that drip irrigations have:
 - valve
 - dripper/emitter (18" between each)
 - end stop
+## Valves
+The valve is what turns the irrigation system on and off.
+ 
+**Isolation Valves** are used for manual systems that don't need to be shut off a lot. They are usually close to their water supply and can be put anywhere ina system.
+
+**Control Valves** theses valves turn the water on or off for single circuits. This would be helpful if a part of the garden is being irrigated differently from other parts of the garden. Control valves can be used for automated systems or they can be operated manually. You can also have many control valves within one system. You can have one valves that control many emitters 
+
