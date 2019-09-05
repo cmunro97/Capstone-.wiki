@@ -23,5 +23,25 @@ The valve is what turns the irrigation system on and off.
 
 **Control Valves** theses valves turn the water on or off for single circuits. This would be helpful if a part of the garden is being irrigated differently from other parts of the garden. Control valves can be used for automated systems or they can be operated manually. You can also have many control valves within one system. You can have one valve that controls many emitters 
 
-## Backflow preventer
-The backflow preventer is there to prevent things like bacteria and other dirt from getting into the drinking water supply
+**Pressure Reducing Valves** Helps to maintain constant pressure throughout the system. Drip irrigation usually work better with low pressure.
+
+**Flush Valve** This is for the end of the drip tube and to help reduce the growth of algae or sediment build up. Each year, you should re flush your pipes.
+
+## Pressure Regulator
+You can have a non-adjustable water regulator or one that you can adjust. If you have a non adjustable water regulator, you will want to install it after the control valve, but if you have an adjustable one, you can place it before or after. 
+
+## Back flow preventer
+The back flow preventer is there to prevent things like bacteria and other dirt from getting into the drinking water supply
+
+## Emitters 
+This device is what actually controls how much water is being let out. Emitters are small caps that fit onto holes in the pipes. Emitters are usually placed about 18 in apart but it they can be places further.
+
+## The Pipes
+**Main Pipe** This is the pipe that connects the pipes in the garden to the control valve. You can use different materials like PVC or Polyethylene however, PVC is easily damaged by sunlight and Polyethylene is mostly used for low pressure because it can burst easily.
+**Sub Pipe** Usually places downstream from the pressure valve and are placed between control valve and the drip emitters. 
+
+## Drip tubes
+These are usually made out of Polyethylene and have low pressure. The drip tube are not buried, they should stay on top of the ground. 
+
+
+
