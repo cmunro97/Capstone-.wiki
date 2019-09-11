@@ -43,5 +43,8 @@ This device is what actually controls how much water is being let out. Emitters 
 ## Drip tubes
 These are usually made out of Polyethylene and have low pressure. The drip tube are not buried, they should stay on top of the ground. 
 
+## Objectives
+**What are we proposing?** We are proposing to create an automated water irrigation system specifically using drip irrigation. In order to accomplish this we plan on using valves, pipes, raspberry pi software, drip tubes, emitter devices, back-flow prevention, and the MIT APP inventor.
+
 
 
