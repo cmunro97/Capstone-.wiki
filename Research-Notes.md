@@ -46,5 +46,21 @@ These are usually made out of Polyethylene and have low pressure. The drip tube 
 ## Objectives
 **What are we proposing?** We are proposing to create an automated water irrigation system specifically using drip irrigation. In order to accomplish this we plan on using valves, pipes, raspberry pi software, drip tubes, emitter devices, back-flow prevention, and the MIT APP inventor.
 
-
+\begin{table}[]
+\begin{tabular}{cl}
+\hline
+\multicolumn{2}{|c|}{Budget}                                                                                                             \\ \hline
+\multicolumn{1}{|c|}{Item}                                                                               & \multicolumn{1}{c|}{Price}    \\ \hline
+\multicolumn{1}{|c|}{Filtration device}                                                                  & \multicolumn{1}{c|}{\$20.00}  \\ \hline
+\multicolumn{1}{|c|}{12v motor x2}                                                                       & \multicolumn{1}{c|}{\$16.00}  \\ \hline
+\multicolumn{1}{|c|}{syringe x2}                                                                         & \multicolumn{1}{c|}{\$7.00}   \\ \hline
+\multicolumn{1}{|c|}{SparkFun soil moisture sensor (with screw terminals)}                               & \multicolumn{1}{c|}{\$6.95}   \\ \hline
+\multicolumn{1}{|c|}{DHT11 basic temperature-humidity sensor + extras}                                   & \multicolumn{1}{l|}{\$5.00}   \\ \hline
+\multicolumn{1}{|c|}{Light dependent resistors (or a more durable version of them)}                      & \multicolumn{1}{l|}{\$3.99}   \\ \hline
+\multicolumn{1}{|c|}{Adafruit METRO 328 Fully Assembled - Arduino IDE compatible - ATmega328}            & \multicolumn{1}{l|}{\$17.50}  \\ \hline
+\multicolumn{1}{|c|}{Mister Landscaper Drip Irrigation Mister Riser Assembly}                            & \multicolumn{1}{l|}{\$2.68x?} \\ \hline
+\multicolumn{1}{|l|}{Mister Landscaper 1/2-in x 100-ft Polyethylene Drip Irrigation Distribution Tubing} & \multicolumn{1}{l|}{\$15.75}  \\ \hline
+\multicolumn{1}{l}{}                                                                                     &                              
+\end{tabular}
+\end{table}
 
