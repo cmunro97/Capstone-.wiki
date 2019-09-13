@@ -49,7 +49,7 @@ These are usually made out of Polyethylene and have low pressure. The drip tube 
 We are proposing to create an automated water irrigation system specifically using drip irrigation. In order to accomplish this we plan on using valves, pipes, raspberry pi software, drip tubes, emitter devices, back-flow prevention, and the MIT APP inventor.
 
 
-** What is the Finished Project going to do?**
+**What is the Finished Project going to do?**
 
 The finished product is going to be a drip water irrigation system controlled by an android app that is also going to do a variety of other interesting things. The purpose of the drip irrigation system in itself is to water the crops in the school garden, drip irrigation works by having drip emitters close to the roots of the plants. The app itself is going to be in control of the pump that controls the water flow of the irrigation system which will facilitate turning the whole thing on and off. The application is also going to measure luminosity, the moisture of the soil, temperature, and humidity to make it easier for Mr.Davis to know when the garden needs something.
 
