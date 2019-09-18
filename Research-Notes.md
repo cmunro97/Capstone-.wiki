@@ -74,3 +74,4 @@ The finished product is going to be a drip water irrigation system controlled by
 \end{tabular}
 \end{table}
 
+Gaby and I will work together to create the mechanical side of this project. This will include 
