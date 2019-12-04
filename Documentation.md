@@ -11,3 +11,6 @@ During this month we finished our documentation and edited it for clarity so we 
 
 Here is a picture of our first design of the gear that will be attached to the ball valve.
 [[https://github.com/cmunro97/Capstone-/blob/master/Ball%20Valve%20Gear%201.JPG]]
+
+Here is a picture of our first design of the gear that will be attached to the servo. We will be using one with six arms so that we can get the most power since opening the valve can be a bit difficult.
+[[https://github.com/cmunro97/Capstone-/blob/master/Servo%20Valve%20Gear%201.JPG]]
