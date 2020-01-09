@@ -19,4 +19,8 @@ Here is a picture of our first design of the gear that will be attached to the s
 We discovered that our raspberry pi will not work with the computers we use because the HDMI cable the lab has is too small for our pi. Instead, we have to use the monitor in the corner of the lab. At the moment we have not fiddled with it a lot. 
 
 
+[[https://github.com/cmunro97/Capstone-/blob/master/app1.png]]
 
+[[https://github.com/cmunro97/Capstone-/blob/master/app2.png]]
+
+Here is the progress that Adela made on the app so far.
