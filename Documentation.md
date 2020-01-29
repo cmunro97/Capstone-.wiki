@@ -24,3 +24,8 @@ We discovered that our raspberry pi will not work with the computers we use beca
 [[https://github.com/cmunro97/Capstone-/blob/master/app2.png]]
 
 Here is the progress that Adela made on the app so far.
+
+
+** January**
+Gabby has finished the gears and has begun working on the box that the raspberry pi will, adafruit metro and humidity sensor will go in. 
+[[https://github.com/cmunro97/Capstone-/blob/master/boxsketch1.png]] this is the sketch that Gabby created for the box. Instead of having t-cuts, we are going to be using acrylic glue. This essentially makes two pieces one, making the box waterproof. We have also begun the assembly for the ball valve. Claire has finished the holder and is now adding gears to make sure it all works together before we print the pieces out.
