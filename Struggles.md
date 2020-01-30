@@ -1,0 +1,2 @@
+* There was a lot of trouble trying to figure out how to connect the pi and sensors to the app. At first, we were going to use the cloud, but that would cost a lot of money. We found a fire database called Google Firebase
+ * We also had trouble mating the gears because, in order to mate them, they had to be on the same structure. However, that was not how we built our solenoid valve.
