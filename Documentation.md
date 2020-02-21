@@ -32,3 +32,4 @@ Gabby has finished the gears and has begun working on the box that the raspberry
 
 ### **February** 
 Gabby started working on the box that the pi, humidity sensor, and adafruit metro will be in. Gabby Finished the box and began working on an assembly with everything that will go on the box. However, this was a bit difficult because they did not have all of the right equipment. Gabby had to look online to find some things although they were not quite the same. Claire continued to work on the solenoid valve assembly and finished that as well. All of the hardware is done, for now, we are just making minor adjustments before we print them for the first time. Then we can test them and make changes accordingly.
+ 
