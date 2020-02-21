@@ -5,3 +5,5 @@
 
 
 * There was also some trouble with the notches on the box. At first, Gabby was trying to make the notches with the use of a template. However, she soon found out that there was a specific way the notches have to go, otherwise, the box would not fit together. She then used a template online and followed the way they had the notches. 
+
+![](https://github.com/cmunro97/Capstone-/blob/master/drawing%201.png)Original design that had to be thrown out.
