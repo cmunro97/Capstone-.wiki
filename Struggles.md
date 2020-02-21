@@ -8,5 +8,5 @@
 
 ![](https://github.com/cmunro97/Capstone-/blob/master/drawing%201.png)Original design that had to be thrown out.
 
-Claire and Gabby discovered that the six-armed servo they wanted to use only fit on a continuous servo. We didn't want a continuous servo to be controlling the ball valve because it wouldn't allow it to open and close. It would just go in circles. We tried to find a six-armed servo that would fit on a 180 servo, but we could only find two armed servoes with small arms sticking out from it. 
+* Claire and Gabby discovered that the six-armed servo they wanted to use only fit on a continuous servo. We didn't want a continuous servo to be controlling the ball valve because it wouldn't allow it to open and close. It would just go in circles. We tried to find a six-armed servo that would fit on a 180 servo, but we could only find two armed servoes with small arms sticking out from it. 
 [[https://github.com/cmunro97/Capstone-/blob/master/servo%20arm.JPG]]
