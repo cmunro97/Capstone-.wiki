@@ -37,4 +37,6 @@ Gabby started working on the box that the pi, humidity sensor, and adafruit metr
 ![](https://github.com/cmunro97/Capstone-/blob/master/Annotation%202020-02-14%20102000.png)
 ![](https://github.com/cmunro97/Capstone-/blob/master/Annotation%202020-02-14%20102246.png)
 ![](https://github.com/cmunro97/Capstone-/blob/master/Annotation%202020-02-14%20103426.png)
+
+
  
