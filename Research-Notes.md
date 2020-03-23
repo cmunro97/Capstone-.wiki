@@ -2,6 +2,21 @@ Welcome to the Capstone- wiki!
 # What is irrigation
 Irrigation is bringing water to crops from another place. That could be in the form of canals, sprinklers, aqueducts, pipes, etc. Good for places with little or seasonal rainfall, or for gardeners who can't come in every day to water crops. There are many forms of irrigation: flooding, bringing the water between the rows of plants, spraying water through sprinklers, or letting water travel through pipes with holes in them. For our project, we will be using the last option. This is called DRIP IRRIGATION, the water is more focused on the plants, one of the more efficient forms. 
 - Leads to a more reliable food source
+
+# Types of Irrigation
+There are many different ways you can water plants and some are more effective than others.
+## Furrow
+Furrow irrigation delivers water through trenches on either side of the plant rows. The water flows into the trenches flooding them so the water can seep into the beds. This type of system works well for crops planted in rows and plants that are sensitive to direct watering (ie. tomatoes, beans, potatoes) and each row can be controlled separately if chose to set it up that way. 
+* Some negatives:
+
+The land you use for furrow irrigation must be flat or else the same amount of water will not be delivered to every single part of the area. Furrow irrigation is not the most effective way or irrigating a garden because of the potential runoff and evaporation that could happen from the sitting water.
+
+
+## Center-Pivot
+## Sub-irrigation
+## Lateral Move Irrigation
+
+
 ## Drip Irrigation
 Drip irrigation works by having drip emitters close to the roots. This allows watering to be a lot more precise and is easier to control. The water is released slow and steady rate and is connected to some sort of hose. Another way to form drip irrigation is having the emitters built into the feeder hose instead of having rows for many emitters. For both systems, the size of the emitter is no larger than a quarter. 
 ### The history
@@ -25,28 +40,28 @@ The valve is what turns the irrigation system on and off.
 
 **Pressure Reducing Valves** Helps to maintain constant pressure throughout the system. Drip irrigation usually work better with low pressure.
 
-**Flush Valve** This is for the end of the drip tube and to help reduce the growth of algae or sediment build up. Each year, you should re flush your pipes.
+**Flush Valve** This is for the end of the drip tube and to help reduce the growth of algae or sediment build-up. Each year, you should re flush your pipes.
 
 ## Pressure Regulator
-You can have a non-adjustable water regulator or one that you can adjust. If you have a non adjustable water regulator, you will want to install it after the control valve, but if you have an adjustable one, you can place it before or after. 
+You can have a non-adjustable water regulator or one that you can adjust. If you have a nonadjustable water regulator, you will want to install it after the control valve, but if you have an adjustable one, you can place it before or after. 
 
-## Back flow preventer
-The back flow preventer is there to prevent things like bacteria and other dirt from getting into the drinking water supply
+## Backflow preventer
+The backflow preventer is there to prevent things like bacteria and other dirt from getting into the drinking water supply
 
 ## Emitters 
-This device is what actually controls how much water is being let out. Emitters are small caps that fit onto holes in the pipes. Emitters are usually placed about 18 in apart but it they can be places further.
+This device is what actually controls how much water is being let out. Emitters are small caps that fit onto holes in the pipes. Emitters are usually placed about 18 in apart but they can be places further.
 
 ## The Pipes
 **Main Pipe** This is the pipe that connects the pipes in the garden to the control valve. You can use different materials like PVC or Polyethylene however, PVC is easily damaged by sunlight and Polyethylene is mostly used for low pressure because it can burst easily.
-**Sub Pipe** Usually places downstream from the pressure valve and are placed between control valve and the drip emitters. 
+**Sub Pipe** Usually places downstream from the pressure valve and are placed between the control valve and the drip emitters. 
 
 ## Drip tubes
-These are usually made out of Polyethylene and have low pressure. The drip tube are not buried, they should stay on top of the ground. 
+These are usually made out of Polyethylene and have low pressure. The drip tube is not buried, they should stay on top of the ground. 
 
 ## Objectives
 **What are we proposing?** 
 
-We are proposing to create an automated water irrigation system specifically using drip irrigation. In order to accomplish this we plan on using valves, pipes, raspberry pi software, drip tubes, emitter devices, back-flow prevention, and the MIT APP inventor.
+We are proposing to create an automated water irrigation system specifically using drip irrigation. In order to accomplish this, we plan on using valves, pipes, raspberry pi software, drip tubes, emitter devices, back-flow prevention, and the MIT APP inventor.
 
 
 **What is the Finished Project going to do?**
