@@ -7,10 +7,10 @@ Irrigation is bringing water to crops from another place. That could be in the f
 There are many different ways you can water plants and some are more effective than others.
 ## Furrow
 Furrow irrigation delivers water through trenches on either side of the plant rows. The water flows into the trenches flooding them so the water can seep into the beds. This type of system works well for crops planted in rows and plants that are sensitive to direct watering (ie. tomatoes, beans, potatoes) and each row can be controlled separately if chose to set it up that way. 
+
 **Some negatives:**
 
 The land you use for furrow irrigation must be flat or else the same amount of water will not be delivered to every single part of the area. Furrow irrigation is not the most effective way or irrigating a garden because of the potential runoff and evaporation that could happen from the sitting water.
-
 
 ## Center-Pivot
 ## Sub-irrigation
