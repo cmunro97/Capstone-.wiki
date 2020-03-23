@@ -13,6 +13,8 @@ Furrow irrigation delivers water through trenches on either side of the plant ro
 The land you use for furrow irrigation must be flat or else the same amount of water will not be delivered to every single part of the area. Furrow irrigation is not the most effective way or irrigating a garden because of the potential runoff and evaporation that could happen from the sitting water.
 
 ## Center-Pivot
+This type of irrigation system delivers water to crops in a circular motion around a central pivot point and water from above. The pivot point is what the system moves around where the water enters 
+
 ## Sub-irrigation
 ## Lateral Move Irrigation
 
