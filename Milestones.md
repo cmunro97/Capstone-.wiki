@@ -1,6 +1,6 @@
 # 3/30 Milestone
 
-**Where is our Project**
+**Where is our Project Now**
 
 **What have we done this week**
 
