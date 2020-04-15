@@ -13,9 +13,21 @@ Furrow irrigation delivers water through trenches on either side of the plant ro
 The land you use for furrow irrigation must be flat or else the same amount of water will not be delivered to every single part of the area. Furrow irrigation is not the most effective way or irrigating a garden because of the potential runoff and evaporation that could happen from the sitting water.
 
 ## Center-Pivot
-This type of irrigation system delivers water to crops in a circular motion around a central pivot point and water from above. The pivot point is what the system moves around where the water enters and where the control panel is located. The command panel is what tells the pivot point what to do. 
+This type of irrigation system delivers water to crops in a circular motion around a central pivot point and water from above. The pivot point is what the system moves around where the water enters and where the control panel is located. The command panel is what tells the pivot point what to do. The parts that allow the machine to move around the field is called the drive unit. Part of the drive unit also includes a span, these are pipes in between the drive unit. Each drive unit has a tower box that tells it where to go. This method of irrigation is more environmentally friendly than other methods but is still only 80% effective. 
+
 
 ## Sub-irrigation
+This form of irrigation is not usually found in large farm productions. It is irrigation on a smaller scale, usually one pot. In this system, the nutrients and water are at the bottom of the pot. They travel towards the roots through capillary actions. There are many advantages to using sub-irrigation:
+
+* The water can be used many times
+* There is no runoff 
+* Nutrient and water usage is decreased by %50
+* It is easy to replace the pot if the plant gets bigger
+* Plants grow at a faster rate
+* Not as much human labor involved
+*
+
+
 ## Lateral Move Irrigation
 
 
