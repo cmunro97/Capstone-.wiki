@@ -25,8 +25,13 @@ This form of irrigation is not usually found in large farm productions. It is ir
 * It is easy to replace the pot if the plant gets bigger
 * Plants grow at a faster rate
 * Not as much human labor involved
-*
 
+
+**Different Systems**
+
+_Caparilly Mat System _
+
+The pot is placed on a capillary mat which keeps the pot wet all of the time through holes in the bottom of them. 
 
 ## Lateral Move Irrigation
 
