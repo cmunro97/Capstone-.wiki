@@ -29,7 +29,7 @@ This form of irrigation is not usually found in large farm productions. It is ir
 
 **Different Systems**
 
-_Caparilly Mat System _
+_Caparilly Mat System_
 
 The pot is placed on a capillary mat which keeps the pot wet all of the time through holes in the bottom of them. 
 
