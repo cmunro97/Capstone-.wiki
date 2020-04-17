@@ -14,3 +14,19 @@ Our biggest success is that we are able to expand our knowledge of irrigation sy
 
 **Plan for the future**
 Our plan for the future is to continue learning more about irrigation and to work on our final paper. 
+
+
+
+
+# 4/13 Milestone
+
+**Now**
+
+
+**This Week**
+
+
+**Sucess**
+
+
+**Future**
