@@ -22,11 +22,13 @@ Our plan for the future is to continue learning more about irrigation and to wor
 
 **Now**
 
+Even though we are not able to work on the physical part of our project anymore, we are still working on our final paper and are making a lot of progress on the research part of it.
 
 **This Week**
-
+This week we continued to look at the different types of irrigation systems, specifically sub-irrigation and the variation of that system.
 
 **Sucess**
-
+This week we were successful in continuing to expand our knowledge on irrigation systems.
 
 **Future**
+There are a few more different types of irrigation systems we want to research before we move on to other aspects of research and the final paper.
