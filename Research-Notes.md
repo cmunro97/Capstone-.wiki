@@ -31,7 +31,11 @@ This form of irrigation is not usually found in large farm productions. It is ir
 
 _Caparilly Mat System_
 
-The pot is placed on a capillary mat which keeps the pot wet all of the time through holes in the bottom of them. 
+The pot is placed on a capillary mat which keeps the pot wet all of the time through holes in the bottom of them. The mat is covered by a piece of plastic. There are drip tubes on the fabric where the water is provided. The plastic is usually perforated to help prevent the growth of algae. 
+
+_Trough System_
+
+The plants are placed in metal or plastic troughs with a slight incline or decline. The nutrient solution is supplied through tubing (similar to the type used in drip irrigation) and works its way from top to bottom. The water eventually flows to a storage tank that is usually placed under the plants and is reused. This option is a pretty cheap option and is very easy to install.
 
 ## Lateral Move Irrigation
 
