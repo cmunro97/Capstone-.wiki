@@ -32,3 +32,22 @@ This week we were successful in continuing to expand our knowledge on irrigation
 
 **Future**
 There are a few more different types of irrigation systems we want to research before we move on to other aspects of research and the final paper.
+
+
+
+# 4/20 Milestone
+
+**Now**
+The research for our project is continuing 
+
+
+**This Week**
+This week we continued to look at different forms of irrigation and also found pictures that we will use for the final paper. 
+
+
+**Sucess**
+I think that finding the pictures ahead of time will save us a lot of time when we start putting things in our paper. When we did our proposal it was a bit time consuming finding pictures with correct links so we could do the correct citation. Doing it early helps us to weed out the pictures that don't work.
+
+
+**Future**
+In the future, we plan to start actually typing the final paper. 
