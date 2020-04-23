@@ -37,8 +37,6 @@ _Trough System_
 
 The plants are placed in metal or plastic troughs with a slight incline or decline. The nutrient solution is supplied through tubing (similar to the type used in drip irrigation) and works its way from top to bottom. The water eventually flows to a storage tank that is usually placed under the plants and is reused. This option is a pretty cheap option and is very easy to install.
 
-## Lateral Move Irrigation
-
 
 ## Drip Irrigation
 Drip irrigation works by having drip emitters close to the roots. This allows watering to be a lot more precise and is easier to control. The water is released slow and steady rate and is connected to some sort of hose. Another way to form drip irrigation is having the emitters built into the feeder hose instead of having rows for many emitters. For both systems, the size of the emitter is no larger than a quarter. 
