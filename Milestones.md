@@ -50,4 +50,4 @@ I think that finding the pictures ahead of time will save us a lot of time when 
 
 
 **Future**
-In the future, we plan to start actually typing the final paper. 
+In the future, we plan to start actually typing the final paper. We downloaded our Solidworks files onto a hard drive and were wondering if there is anyway we could work on them from our Chromebooks?
