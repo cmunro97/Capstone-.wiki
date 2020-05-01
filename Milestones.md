@@ -9,7 +9,7 @@ We have begun working on our final paper by doing some more research on the diff
 
 
 **Our biggest success over the past 2 weeks**
-Our biggest success is that we are able to expand our knowledge of irrigation systems.
+Our biggest success is that we can expand our knowledge of irrigation systems.
 
 
 **Plan for the future**
@@ -50,7 +50,7 @@ I think that finding the pictures ahead of time will save us a lot of time when 
 
 
 **Future**
-In the future, we plan to start actually typing the final paper. We downloaded our Solidworks files onto a hard drive and were wondering if there is any way we could work on them from our Chromebooks?
+In the future, we plan to start typing the final paper. We downloaded our Solidworks files onto a hard drive and were wondering if there is any way we could work on them from our Chromebooks?
 
 
 # 4/27 Milestone
