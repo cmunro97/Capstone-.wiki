@@ -51,3 +51,18 @@ I think that finding the pictures ahead of time will save us a lot of time when 
 
 **Future**
 In the future, we plan to start actually typing the final paper. We downloaded our Solidworks files onto a hard drive and were wondering if there is any way we could work on them from our Chromebooks?
+
+
+# 4/27 Milestone
+
+**Now**
+We are beginning to write the final paper.  
+
+**This Week**
+We wrote the objectives section, Introduction, and executive summary this week.
+
+**Sucess**
+We are making good progress on the paper and have a lot of previous research that we can easily put in the paper.
+
+**Future**
+We are interested in getting the license for xDesign so that we can at least do an assembly and take a screenshot of it. We are also going to be continuing to work on our final paper. 
