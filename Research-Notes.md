@@ -73,16 +73,14 @@ The backflow preventer is there to prevent things like bacteria and other dirt f
 This device is what actually controls how much water is being let out. Emitters are small caps that fit onto holes in the pipes. Emitters are usually placed about 18 in apart but they can be places further.
 
 ## The Pipes
-**Main Pipe** This is the pipe that connects the pipes in the garden to the control valve. You can use different materials like PVC or Polyethylene however, PVC is easily damaged by sunlight and Polyethylene is mostly used for low pressure because it can burst easily.
+**Main Pipe** This is the pipe that connects the pipes in the garden to the control valve. You can use different materials like PVC or Polyethylene however, PVC is easily damaged by sunlight, and Polyethylene is mostly used for low pressure because it can burst easily.
 **Sub Pipe** Usually places downstream from the pressure valve and are placed between the control valve and the drip emitters. 
 
 ## Drip tubes
 These are usually made out of Polyethylene and have low pressure. The drip tube is not buried, they should stay on top of the ground. 
 
-# **look up google firebase**
-
-
-
+# Google Firebase
+It is used to sync and store data from different devices. This program can be used offline and can sync the data in real-time. Essentially it is a database that we could use to store the data collected from our various sensors. 
 
 
 
